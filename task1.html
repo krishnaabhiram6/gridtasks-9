@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASK-1</title>
+    <style>
+        .child1{
+            background-color: white;
+            border: 10px solid grey;
+            /* grid-row: 1/4; */
+
+        }
+        .child2{
+            background-color: white;
+            border: 10px solid grey;
+            /* grid-column: 2/3;
+            grid-row: 1/4; */
+
+
+        }
+        .child3{
+            background-color: white;
+            border: 10px solid grey;
+            /* grid-column: 3/4;
+            grid-row: 1/4; */
+        }
+        .parent{
+            height: 600px;
+            width: 600px;
+            display: grid;
+            height: 80vh;
+            gap: 20px;
+            grid-template-columns: repeat(3,1fr);
+            background-color: grey;
+         
+        }
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child1"></div>
+        <div class="child2"></div>
+        <div class="child3"></div>
+    </div>
+</body>
+</html>
